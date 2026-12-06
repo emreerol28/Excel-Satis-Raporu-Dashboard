@@ -3,7 +3,8 @@
 
 Bu proje, çok yıllı (2018–2020) otomotiv satış verilerini marka, eyalet ve satış temsilcisi bazında analiz etmek için geliştirilmiş dinamik ve makro destekli (`.xlsm`) bir **Excel Dashboard** çalışmasıdır.
 
-Ekran görüntüsü 2026-11-24 185709.png
+<img width="1440" height="787" alt="Ekran görüntüsü 2026-12-06 175245" src="https://github.com/user-attachments/assets/4b3432a0-4e13-4f5f-8f99-dd0e6f26829a" />
+
 ## 🚀 Öne Çıkan Özellikler
 
 * **Dinamik VBA Kadran Göstergeleri (Gauge Charts):** Hedef/Gerçekleşme (`H/G`) oranlarına göre açıları VBA makroları ile otomatik güncellenen marka bazlı performans ibreleri.
